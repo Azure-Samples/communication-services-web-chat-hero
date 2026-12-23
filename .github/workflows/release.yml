@@ -19,7 +19,7 @@ jobs:
       - name: Setup NodeJS
         uses: actions/setup-node@v4
         with:
-          node-version: "lts/*"
+          node-version: "^24.22.1"
 
       - name: Build
         shell: bash
